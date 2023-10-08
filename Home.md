@@ -1,0 +1,1 @@
+In order for the config to be loaded correctly, it must be in the same folder as the executable, the one in the project files IS JUST FOR SHOW.
